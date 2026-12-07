@@ -2,101 +2,220 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Yan K. Zé</title>
-  <style>
-    body {
-  font-family: Georgia, serif;
-  background-image: url('photo_website.jpg');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  background-repeat: no-repeat;
-  margin: 0;
-  padding: 40px 20px;
-  min-height: 100vh;
-}
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-      background-color: white;
-      padding: 40px;
-      box-shadow: 0 0 15px rgba(0,0,0,0.1);
-    }
-    h1 {
-      text-align: center;
-      font-weight: normal;
-      font-size: 28px;
-      margin-bottom: 20px;
-    }
-    .nav {
-      text-align: center;
-      border-top: 2px solid #333;
-      border-bottom: 2px solid #333;
-      padding: 10px 0;
-      margin-bottom: 30px;
-    }
-    .nav a {
-      color: #1a5276;
-      text-decoration: none;
-      margin: 0 10px;
-    }
-    .nav a:hover {
-      text-decoration: underline;
-    }
-    .content {
-      display: flex;
-      gap: 30px;
-      align-items: flex-start;
-    }
-    .photo img {
-      width: 220px;
-      border-radius: 4px;
-    }
-    .bio {
-      flex: 1;
-      line-height: 1.6;
-    }
-    .bio a {
-      color: #1a5276;
-    }
-    .contact {
-      margin-top: 20px;
-    }
-    .contact p {
-      margin: 4px 0;
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yan Kévin Zé</title>
+  <meta name="description" content="Yan Kévin Zé, MSc in Mathematical Sciences (AIMS Rwanda). Knot theory, low-dimensional topology, geometry and mathematical physics.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <div class="container">
+
+<!-- Icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M2 8.5h4.2V22H2zM4.1 2a2.4 2.4 0 1 1 0 4.8 2.4 2.4 0 0 1 0-4.8zM9 8.5h4v1.9c.6-1.1 2-2.2 4.100-2.200 4.300 0 5 2.800 5 6.500V22H18v-6.500c0-1.600 0-3.600-2.200-3.600s-2.600 1.700-2.600 3.500V22H9z"/></symbol>
+  <symbol id="i-github" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M2 4h20v2.500l-10 6.500L2 6.500zM2 9l10 6.500L22 9v11H2z"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 17 3 8l2.500-2.500L12 12l6.500-6.500L21 8z"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="m12 7 9 9-2.500 2.500L12 12l-6.500 6.500L3 16z"/></symbol>
+</svg>
+
+<button id="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+<header>
+  <nav>
+    <ul id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#activities">Activities</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div id="lead">
+  <div>
     <h1>Yan Kévin Zé</h1>
-    <div class="nav">
-       <a href="index.html">Home</a> - <a href="research.html">Research</a> - <a href="CV_Yan.pdf">CV</a> - <a href="">Activities</a>
-    </div>
-
-    <div class="content">
-      <div class="photo">
-        <img src="WhatsApp Image 2026-09-08 at 11.06.58.jpeg" alt="Yan Kevin Zé">
-      </div>
-      <div class="bio">
-        <p>
-          I hold an MSc in Mathematical Sciences from AIMS Rwanda, with a thesis on
-          Stallings' Fibration Theorem for knot exteriors, supervised by
-          <a href="https://www.maths.gla.ac.uk/~alecuona/index_EN.html">Professor Ana García Lecuona</a> (University of Glasgow). I also hold a
-          Master's in Geometry from the University of Yaoundé I. Starting in
-          July 2026, I will join the MIORPA programme at the University of Oxford,
-          working with Dr. Christopher Couzens on new supergravity
-          solutions using toric geometry. You can find more information in my
-          <a href="CV_Yan.pdf">curriculum vitae</a>.
-        </p>
-
-        <div class="contact information">
-          <p><strong>Email :  </strong> first name [dot] middle name [at] aims [dot] ac [dot] rw</p>
-          <p><strong>Address : </strong> Kigali, Rwanda</p>
-          <p><strong>Phone :   </strong> +250 781-934-981 & +237 651-381-679 (whatsapp)</p>
-        </div>
-      </div>
+    <h2>MSc in Mathematical Sciences &mdash; AIMS&nbsp;Rwanda<br>Master in Mathematics &mdash; University&nbsp;of&nbsp;Yaoundé&nbsp;I</h2>
+    <a href="CV_Yan.pdf" target="_blank" rel="noopener" class="btn">Download CV</a>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/yan-kevin-ze-503b99398" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a>
+      <a href="https://github.com/yan2002-hue" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a>
+      <a href="#contact" aria-label="Contact"><svg class="icon"><use href="#i-mail"/></svg></a>
     </div>
   </div>
+  <a href="#about" class="round" aria-label="Scroll down"><svg class="icon"><use href="#i-down"/></svg></a>
+</div>
+
+<main>
+<section id="about">
+  <div class="about-grid">
+    <div class="about-side">
+      <h2 class="heading">About Me</h2>
+      <img src="images/yan.jpg" alt="Yan Kévin Zé" class="about-photo" width="720" height="958">
+      <div class="social">
+        <a href="https://www.linkedin.com/in/yan-kevin-ze-503b99398" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a>
+        <a href="https://github.com/yan2002-hue" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a>
+      </div>
+    </div>
+    <div class="about-text">
+      <p>
+        I hold an MSc in Mathematical Sciences from AIMS Rwanda, with a
+        <a href="yan_kevin_Essay_Final_Version_2026.pdf">thesis</a> on Stallings' fibration theorem for knot exteriors,
+        supervised by <a href="https://www.maths.gla.ac.uk/~alecuona/index_EN.html">Professor Ana García Lecuona</a>
+        (University of Glasgow). I also hold a Master's in Geometry from the University of Yaoundé I. From July to
+        September 2026, I was a research intern in the MIORPA programme at the University of Oxford, working with
+        Dr. Christopher Couzens on new supergravity solutions using toric geometry.
+      </p>
+      <p>
+        My mathematical interests lie primarily in algebraic and geometric topology, with a particular focus on knot
+        theory and low-dimensional topology. I am especially interested in the topology of three- and four-dimensional
+        manifolds, the algebraic invariants of knots and manifolds, and the interplay between topological and geometric
+        structures.
+      </p>
+      <p>
+        I am also interested in differential geometry and mathematical physics. You can find more information in my
+        <a href="CV_Yan.pdf">curriculum vitae</a>.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="heading">Education</h2>
+  <div class="block">
+    <div class="block-top"><h3>African Institute for Mathematical Sciences</h3><span>2025 &ndash; 2026</span></div>
+    <h4>MSc in Mathematical Sciences, Rwanda</h4>
+    <p>Thesis: <a href="yan_kevin_Essay_Final_Version_2026.pdf">On Stallings' Fibration Theorem for Knot Exteriors</a></p>
+    <p>Advisor: Prof. Ana García Lecuona</p>
+  </div>
+  <div class="block">
+    <div class="block-top"><h3>University of Yaoundé I</h3><span>2024 &ndash; 2026</span></div>
+    <h4>Master 2 in Fundamental Mathematics (Geometry&ndash;Topology), Cameroon</h4>
+    <p>Thesis: <a href="Memoire_Yann.pdf">Cohomology of Homogeneous Spaces: Stiefel and Complex Grassmann Manifolds</a></p>
+    <p>Advisor: Dr. Hilaire George Mbiakop</p>
+  </div>
+</section>
+
+<section id="research" class="alt">
+  <h2 class="heading">Research</h2>
+
+  <article class="project photo shadow">
+    <div class="project-info">
+      <div class="badge">&#9733; In progress</div>
+      <h3>Mathematical Physics: Supergravity and Geometry</h3>
+      <p>
+        This project began during the MIORPA research programme at the University of Oxford (July &ndash; September
+        2026), supervised by Tabea Sieper and Dr. Christopher Couzens. It concerns new supergravity solutions of the form
+        AdS<sub>3</sub>&nbsp;&times;&nbsp;M<sub>7</sub> encoding the near-horizon region of a black hole, using toric
+        geometry and differential equations in Mathematica.
+      </p>
+    </div>
+  </article>
+
+  <article class="project shadow">
+    <div class="project-image">
+      <img src="images/pretzel-knot.jpg" width="1000" height="753" loading="lazy" alt="Seifert surface of the pretzel knot P(2p+1, 2q+1, 2r+1)" title="Seifert surface of the pretzel knot P(2p+1, 2q+1, 2r+1)">
+      <img src="images/knot-fibration.jpg" width="496" height="315" loading="lazy" alt="Fiber bundle structure of the knot complement" title="Fiber bundle structure of the knot complement">
+    </div>
+    <div class="project-info">
+      <h3>Low-Dimensional Topology and Knot Theory</h3>
+      <p>
+        My MSc research at AIMS Rwanda focused on Stallings' fibration theorem for knot exteriors, supervised by
+        <a href="https://www.maths.gla.ac.uk/~alecuona/index_EN.html">Professor Ana García Lecuona</a>. This theorem
+        provides a fundamental criterion for determining when the exterior of a knot in the three-sphere fibers over the
+        circle, linking the topology of knot complements to the algebraic properties of their fundamental groups.
+      </p>
+      <p>
+        A central aspect of my work was the relationship between the fundamental group of a knot exterior, its commutator
+        subgroup, and the topology of infinite cyclic covers. I also explored the role of Seifert surfaces and the
+        algebraic techniques used to study these structures.
+        Thesis: <a href="yan_kevin_Essay_Final_Version_2026.pdf">here</a>.
+      </p>
+    </div>
+  </article>
+
+  <article class="project shadow">
+    <div class="project-image">
+      <img src="images/gysin.jpg" width="1000" height="750" loading="lazy" alt="Gysin sequence associated with Stiefel manifolds" title="Gysin sequence associated with Stiefel manifolds">
+    </div>
+    <div class="project-info">
+      <h3>Cohomology of Homogeneous Spaces</h3>
+      <p>
+        In my Master's thesis at the University of Yaoundé I, supervised by
+        <a href="mailto:hilairegeorge@yahoo.fr">Dr. Hilaire George Mbiakop</a>, I studied the cohomology of homogeneous
+        spaces, particularly Stiefel manifolds and complex Grassmannians, using the Gysin exact sequence and
+        characteristic classes, particularly Euler and Chern classes. These tools relate the cohomology of a space to
+        that of its base and fiber, while characteristic classes encode important information about vector bundles.
+        Thesis (in French): <a href="Memoire_Yann.pdf">here</a>.
+      </p>
+    </div>
+  </article>
+</section>
+
+<section id="activities">
+  <h2 class="heading">Activities</h2>
+  <div class="block">
+    <div class="block-top"><h3>CIMPA School: Topological Data Analysis</h3><span>Jan. 25 &ndash; Feb. 5, 2027</span></div>
+    <h4>Pakistan (to attend)</h4>
+  </div>
+  <div class="block">
+    <div class="block-top"><h3>School in PDEs and Randomness</h3><span>Dec. 1 &ndash; 11, 2026</span></div>
+    <h4>AIMS RIC, Rwanda</h4>
+  </div>
+  <div class="block">
+    <div class="block-top"><h3>Algebra, Logic, Geometry and Applications</h3><span>Jul. 20 &ndash; 22, 2026</span></div>
+    <h4>University of Yaoundé I, Cameroon</h4>
+  </div>
+  <div class="block">
+    <div class="block-top"><h3 lang="fr">Méthodes algébro-géométriques pour les systèmes d'information</h3><span>Sep. 3 &ndash; 6, 2024</span></div>
+    <h4>University of Yaoundé I, Cameroon</h4>
+  </div>
+  <div class="block">
+    <div class="block-top"><h3 lang="fr">Récents Développements sur la Géométrie Riemannienne et de Contact</h3><span>Jul. 23 &ndash; 27, 2024</span></div>
+    <h4>University of Yaoundé I, Cameroon</h4>
+  </div>
+  <div class="block">
+    <div class="block-top"><h3>Mathematical School Algebra and Geometry</h3><span>Jul. 24 &ndash; 28, 2023</span></div>
+    <h4>University of Yaoundé I, Cameroon</h4>
+  </div>
+</section>
+
+<section id="skills" class="alt">
+  <h2 class="heading">Research Interests</h2>
+  <ul class="tags">
+    <li>Knot Theory</li><li>Low-Dimensional Topology</li><li>Algebraic Topology</li><li>Geometric Topology</li>
+    <li>Differential Geometry</li><li>Mathematical Physics</li>
+  </ul>
+  <h2 class="heading">Coding</h2>
+  <ul class="tags"><li>Python</li><li>R</li><li>Mathematica</li><li>LaTeX</li></ul>
+</section>
+
+<section id="contact">
+  <h2 class="heading">Get in Touch</h2>
+  <form id="contact-form">
+    <input name="subject" placeholder="Subject" aria-label="Subject" required>
+    <textarea name="message" placeholder="Your message" aria-label="Your message" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+  <div class="contact-details">
+    <p>first name [dot] middle name [at] aims [dot] ac [dot] rw</p>
+    <p>+250 781-934-981 &middot; +237 651-381-679 (WhatsApp)</p>
+    <p>Kigali, Rwanda</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <p>Copyright &copy; 2026 Yan Kévin Zé</p>
+    <a href="#lead" class="round" aria-label="Back to top"><svg class="icon"><use href="#i-up"/></svg></a>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/yan-kevin-ze-503b99398" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a>
+      <a href="https://github.com/yan2002-hue" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a>
+    </div>
+  </div>
+</footer>
+<script src="js/scripts.js"></script>
 </body>
 </html>
